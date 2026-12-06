@@ -272,3 +272,80 @@ footer.site a { color: var(--muted); }
   .rail { padding: 0.25rem 1.25rem 1.5rem; }
   footer.site { flex-direction: column; gap: 0.5rem; padding: 1.5rem 1.25rem 0; }
 }
+
+/* ── Tweet archive (/writing/twitter/) ─────────────────── */
+header.site a.name { color: var(--ink); text-decoration: none; }
+.tw-head { margin-top: 2.5rem; }
+.tw-head h1 {
+  font-size: 2.4rem;
+  line-height: 1.1;
+  margin: 0 0 1rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.tw-head .lede { font-size: 1.1rem; color: var(--muted); }
+.tw-years {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  margin: 1.25rem 0 0.75rem;
+}
+.tw-years a { color: var(--muted); text-decoration: none; }
+.tw-years a:hover { color: var(--ink); }
+.tw-years a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+}
+.tw-toggle {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  cursor: pointer;
+  user-select: none;
+}
+.tw-month { margin-top: 2.5rem; }
+.tw {
+  padding: 1rem 0 0.9rem;
+  border-bottom: 1px solid var(--rule);
+}
+.tw-month .tw:last-child { border-bottom: none; }
+.tw-text {
+  font-size: 1rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.tw-ctx, .tw-foot, .tw-media {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.tw-ctx { margin-bottom: 0.3rem; }
+.tw-media { display: inline-block; margin-top: 0.5rem; }
+.tw-foot { margin-top: 0.5rem; }
+.tw-ctx a, .tw-foot a, .tw-media a, a.tw-media { color: var(--muted); }
+/* Replies ship in the HTML (crawlable) but stay hidden until asked for. */
+.tw--reply { display: none; }
+body.show-replies .tw--reply { display: block; }
+.tw--reply .tw-text { color: #3a3a37; }
+/* A month made only of replies collapses when they're hidden. */
+.tw-month:not(:has(.tw:not(.tw--reply))) { display: none; }
+body.show-replies .tw-month { display: block; }
+.tw-pager {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3rem;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+}
+
+/* Header: keep the name on one line; let the nav drop below it on phones. */
+header.site .name { white-space: nowrap; }
+@media (max-width: 600px) {
+  header.site { flex-wrap: wrap; gap: 0.4rem 1rem; }
+  header.site nav { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+  header.site nav a { margin-left: 0; }
+}

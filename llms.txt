@@ -52,3 +52,4 @@ agentic finance and commerce, on-chain coordination, deeptech.
 ## Optional
 
 - [Recent tweets](https://x.com/ai)
+- [Full tweet archive, newest first](https://anandiyer.com/writing/twitter/)

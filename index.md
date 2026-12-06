@@ -52,7 +52,7 @@ Essays at [anandiyer.substack.com](https://anandiyer.substack.com)
 
 ## What is Anand Iyer posting about?
 
-Recent posts on X: [@ai](https://x.com/ai). Machine-readable feed:
+Recent posts on X: [@ai](https://x.com/ai) ([full archive](https://anandiyer.com/writing/twitter/)). Machine-readable feed:
 [/data/tweets.json](https://anandiyer.com/data/tweets.json).
 
 ## What do people ask about Anand Iyer?

@@ -36,5 +36,19 @@ when the JSON changed, keeping git history clean.
 
 Manual refresh: `python3 scripts/fetch-tweets.py --handle ai --limit 12`.
 
+### Tweet archive (`/writing/twitter/`)
+Static, crawlable pages of every tweet: newest year at `/writing/twitter/`, older
+years at `/writing/twitter/<YYYY>/`. Built from an X data export (Settings → Your
+account → Download an archive):
+
+```sh
+python3 scripts/build-twitter-archive.py ~/Dropbox/twitter-YYYY-MM-DD-<hash>
+```
+
+This writes `data/twitter-archive.json`, the year pages, and the sitemap entries.
+Retweets are dropped; replies to others are in the HTML but hidden behind a
+"Show replies" toggle. Re-run with a fresh export to pick up new tweets
+(`--from-json` rebuilds pages from the stored JSON alone).
+
 ## Deploy
 Push to `master`. GitHub Pages auto-serves. Cache-bust CSS/JS via `?v=YYYYMMDDx` if needed.
