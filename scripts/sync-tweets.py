@@ -3,28 +3,25 @@
 Pull @ai's new posts from the X API into data/twitter-archive.json, then
 rebuild the /writing/twitter/ pages and the homepage rail.
 
-    X_CONSUMER_KEY=… X_CONSUMER_SECRET=… X_ACCESS_TOKEN=… X_ACCESS_TOKEN_SECRET=… \
-      python3 scripts/sync-tweets.py
+    X_BEARER_TOKEN=… python3 scripts/sync-tweets.py
 
 Uses GET /2/users/:id/tweets with since_id = newest archived post, so each run
-only fetches (and is only billed for) posts newer than what's stored. Reading
-your own timeline with your own user token counts as an "owned read" on X's
-pay-per-use plan. Retweets are excluded server-side.
+only fetches (and is only billed for) posts newer than what's stored. Retweets
+are excluded server-side.
 
-Auth is OAuth 1.0a user context: the four values from the app's "Keys and
-tokens" page in the X developer console, generated for the @ai account.
+Auth is the app's Bearer Token (app-only), from the "Keys & Tokens" tab of the
+app in the X developer console. OAuth 1.0a user tokens aren't issued to apps
+created on or after 2026-12-01, and OAuth 2.0 user tokens expire every two
+hours, so app-only is the one that works unattended. Public posts and replies
+are all readable this way.
 Stdlib only, so the GitHub Action needs no pip install.
 """
 from __future__ import annotations
 
-import base64
-import hashlib
-import hmac
 import html
 import json
 import os
 import pathlib
-import secrets
 import subprocess
 import sys
 import time
@@ -38,30 +35,10 @@ USER_ID = "13949232"  # @ai, from account.js in the X data export
 API = f"https://api.x.com/2/users/{USER_ID}/tweets"
 
 
-def oauth1_header(method: str, url: str, params: dict) -> str:
-    ck, cs = os.environ["X_CONSUMER_KEY"], os.environ["X_CONSUMER_SECRET"]
-    tk, ts = os.environ["X_ACCESS_TOKEN"], os.environ["X_ACCESS_TOKEN_SECRET"]
-    oauth = {
-        "oauth_consumer_key": ck,
-        "oauth_nonce": secrets.token_hex(16),
-        "oauth_signature_method": "HMAC-SHA1",
-        "oauth_timestamp": str(int(time.time())),
-        "oauth_token": tk,
-        "oauth_version": "1.0",
-    }
-    q = lambda s: urllib.parse.quote(str(s), safe="~")
-    pairs = sorted((q(k), q(v)) for k, v in {**params, **oauth}.items())
-    base = "&".join([method, q(url), q("&".join(f"{k}={v}" for k, v in pairs))])
-    key = f"{q(cs)}&{q(ts)}".encode()
-    oauth["oauth_signature"] = base64.b64encode(
-        hmac.new(key, base.encode(), hashlib.sha1).digest()).decode()
-    return "OAuth " + ", ".join(f'{q(k)}="{q(v)}"' for k, v in sorted(oauth.items()))
-
-
 def get(params: dict) -> dict:
     url = f"{API}?{urllib.parse.urlencode(params)}"
     req = urllib.request.Request(url, headers={
-        "Authorization": oauth1_header("GET", API, params),
+        "Authorization": f"Bearer {os.environ['X_BEARER_TOKEN']}",
         "User-Agent": "anandiyer.com-archive-sync",
     })
     for attempt in range(3):

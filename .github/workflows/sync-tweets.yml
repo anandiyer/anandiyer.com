@@ -2,8 +2,7 @@ name: Sync tweets
 
 # Daily: pull @ai's new posts from the X API into data/twitter-archive.json,
 # rebuild /writing/twitter/ and the homepage rail, commit only if anything changed.
-# Needs four repo secrets (X_CONSUMER_KEY, X_CONSUMER_SECRET, X_ACCESS_TOKEN,
-# X_ACCESS_TOKEN_SECRET) — see README "Tweet archive".
+# Needs one repo secret, X_BEARER_TOKEN — see README "Tweet archive".
 
 on:
   schedule:
@@ -25,12 +24,9 @@ jobs:
 
       - name: Sync from X API
         env:
-          X_CONSUMER_KEY: ${{ secrets.X_CONSUMER_KEY }}
-          X_CONSUMER_SECRET: ${{ secrets.X_CONSUMER_SECRET }}
-          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
         run: |
-          if [ -z "$X_ACCESS_TOKEN" ]; then
+          if [ -z "$X_BEARER_TOKEN" ]; then
             echo "::warning::X API secrets not set — skipping sync"
             exit 0
           fi
