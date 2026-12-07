@@ -347,6 +347,28 @@ def render_page(year: int, recs: list[dict], years: list[int], counts: dict) -> 
 """
 
 
+def write_rail(recs: list[dict], n: int = 12) -> None:
+    """Homepage tweet rail (data/tweets.json, read by js/render.js): the
+    newest standalone tweets — no replies, no thread continuations."""
+    out = []
+    for r in recs:
+        if r["kind"] != "tweet" or r.get("thread"):
+            continue
+        text = r["text"]
+        for m in r["media"]:
+            text = text.replace(m, "")
+        text = T_CO.sub(lambda m: r["urls"].get(m.group(0), ""), text).strip()
+        if not text:
+            continue
+        created = dt.datetime.fromisoformat(r["created_at"]).astimezone(TZ)
+        out.append({"text": text, "date": created.strftime("%b %-d, %Y"),
+                    "handle": HANDLE, "url": tweet_url(r)})
+        if len(out) == n:
+            break
+    (ROOT / "data" / "tweets.json").write_text(
+        json.dumps(out, indent=2, ensure_ascii=False) + "\n")
+
+
 def write_sitemap(years: list[int]) -> None:
     sm = ROOT / "sitemap.xml"
     xml = sm.read_text()
@@ -390,6 +412,7 @@ def main() -> int:
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(render_page(y, by_year[y], years, counts))
     write_sitemap(years)
+    write_rail(recs)
 
     n_tw = sum(c[0] for c in counts.values())
     print(f"{len(recs)} records ({n_tw} tweets, {len(recs) - n_tw} replies) "

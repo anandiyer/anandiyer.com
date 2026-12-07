@@ -1,7 +1,7 @@
 // Tweet rail renderer. The investments / writing / talks rails are inlined
 // directly in index.html (better for SEO and LLM crawlers that don't run JS).
-// Tweets stay JS-rendered because data/tweets.json is auto-refreshed hourly
-// by .github/workflows/refresh-tweets.yml.
+// Tweets stay JS-rendered because data/tweets.json is auto-refreshed daily
+// by .github/workflows/sync-tweets.yml (X API → scripts/sync-tweets.py).
 
 const escape = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({
