@@ -1,5 +1,59 @@
 [
   {
+    "text": "Between the cold opens and sketches lately, AI bros have officially replaced finance bros as SNL’s favorite punching bag. These writers are letting it rip! https://twitter.com/nbcsnl/status/2129645790595309775",
+    "date": "Dec 7, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2130134016737071390"
+  },
+  {
+    "text": "Microsoft hasn't made a cyber acquisition since 2022. Feels way overdue.\n(source: wikipedia)",
+    "date": "Dec 7, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2130108599305482612"
+  },
+  {
+    "text": "A common fear about post-quantum cryptography is that it will be too heavy for Bitcoin nodes to verify. This FPGA test shows that verifying SHRINCS is actually cheaper in silicon than Bitcoin's current signatures, meaning compute power won't be the bottleneck even if Bitcoin scales significantly or for major exchanges and block explorers.",
+    "date": "Dec 7, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2130081989508370787"
+  },
+  {
+    "text": "If you’re Indian, especially in the diaspora, you need to listen to this conversation between @ashleevance and @srajagopalan. I've always thought India does an excellent job of kneecapping its own startup and industrialization efforts. So this pod was a massive wake-up call.\n\nA few things that really stood out:\n\n- The 7-minute rule: Like PG, Shruti knows within the first 7 minutes of a call whether a young founder is getting a grant. I have so many thoughts on this.\n\n- Breaking the biggest cultural taboo: Indians are obsessed with degrees and credentials. So for 16-19 year olds to turn down a Carnegie Mellon or to drop out of US aerospace programs because college feels \"too slow\" is craziness.\n\n- Moving past the \"software factory\": Instead of outsourcing or SaaS, these kids are going all-in on hard and deep tech. Building rockets, carbon-fiber cargo aircraft, and ocean-skimming planes on shoestring budgets...\n\n- India isn't a single \"blob\": Its 12 largest states are the size of top-50 countries, each bringing something different to the table: the South driving hard tech and manufacturing, the West powering capital and industry, and the North & East supplying massive scale and waves of hungry talent moving freely across state lines.  Each of these areas are also culturally very diverse.\n\n- India doesn't just clone, it leapfrogs: Just as India skipped landlines and jumped straight to 86% mobile penetration, founders are routing around broken infrastructure entirely, like flying over gridlocked traffic, landing cargo planes on water to bypass backlogged ports, and reinventing waste disposal.\n\n- IPO as a late-stage fundraising workaround: Because (Indian) VCs are risk-averse for hardware, India's low IPO bar makes going public a viable way to raise capital. Even if it comes with all the headaches of going public too early.\n\n- The dark side of caste & mafias: It’s not all rosy. Even profitable startups solving obvious problems (like waste) slam into a wall of municipal failures, caste-based unions (yes, still prevalent unfortunately), and local mafias (complete with gundas) making physical threats.\n\nTruly inspiring what Shruti and team are doing. This has definitely enlightened me and pushed me and my family to engage more with what’s being built in India.\n\nPS: I've never lived in India, so please take my assumptions and voiceover with a grain of salt. My mental model is mostly frozen from childhood visits in the 80s & 90s.",
+    "date": "Dec 6, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2129740675553853719"
+  },
+  {
+    "text": "This cycle actually will be different.\n\nThe best time to invest in bitcoin:native or crypto tokens/projects in the past 10 years was right after the 2018 ICO bust because back then crypto was the shiniest game in town. Now retail is chasing AI, and holding Bitcoin has a real opportunity cost. \n\nI still believe it goes up eventually. Just no idea when or why.",
+    "date": "Dec 5, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2129363380842725528"
+  },
+  {
+    "text": "Truly did not expect @MadhuriDixit tweeting about YC or @diljitdosanjh tweeting about Taco Bell's Butter Chicken Chalupas to be on my timeline. Ever.",
+    "date": "Dec 4, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2128946067026989277"
+  },
+  {
+    "text": "If P=BQP is true, then beyond breaking encryption the upside is huge. We wouldn't need quantum computers to solve quantum problems. https://twitter.com/getjonwithit/status/2128539103188615515",
+    "date": "Dec 3, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2128613726698058182"
+  },
+  {
+    "text": "~5 weeks ago when we published this post, we argued that post-quantum cryptography & security is on a live (without sounding alarm bells). Not bringing this up for a victory lap. But this was admittedly prescient.  https://twitter.com/antavedissian/status/2116190895297142931",
+    "date": "Dec 3, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2128557298142658689"
+  },
+  {
+    "text": "Cloudflare should launch a Post-Quantum Forward Deployed Engineer service.",
+    "date": "Dec 3, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2128555421933940975"
+  },
+  {
     "text": "Casually fine-tuning a model with @tinkerapi using Claude. It hit an out of memory error on my mac, diagnosed the issue, added gradient accumulation to fix it, and restarted training in the background by itself. Have to pinch myself.",
     "date": "Dec 2, 2026",
     "handle": "ai",
@@ -16,59 +70,5 @@
     "date": "Dec 1, 2026",
     "handle": "ai",
     "url": "https://x.com/ai/status/2127883096997716283"
-  },
-  {
-    "text": "To put Anthropic's lattice cryptography research into perspective, here’s how today’s quantum hardware compares to what’s needed to break RSA-2048, Bitcoin, and ML-KEM/ML-DSA. h/t Neon & Opus https://x.com/AnthropicAI/status/2127538548119339339",
-    "date": "Nov 30, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2127611362763493591"
-  },
-  {
-    "text": "1. AI was supposed to kill IT services spend\n2. Tariffs should have hit India’s growth hard\n\nWhat actually happened: 7.9% GDP and rising AI/cloud investment. Domestic demand and moving up the AI stack proved way more resilient than modeled. https://x.com/narendramodi/status/2127357498906788221",
-    "date": "Nov 30, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2127469545275416591"
-  },
-  {
-    "text": "As Feynman said, the best way to learn is to teach. I unpacked the P=NP hype using Grok & Gemini. \n\nEven if proven, practical speed at 2048-bit scale is what matters. And post-quantum crypto is the real \"when, not if\". Here’s a plain-English breakdown... https://x.com/i/article/2126851811843903488",
-    "date": "Nov 28, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2126858133603827838"
-  },
-  {
-    "text": "Love how @NojanSheybani frames this: FPGA proves your logic works while ASIC tests real physics, verification coverage, and millions of dollars at stake. Snapping together legos on a reconfigurable board isn't the same as shipping custom silicon. https://x.com/NojanSheybani/status/2093271645784068411",
-    "date": "Nov 24, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2125296141260693784"
-  },
-  {
-    "text": "FPGA demos are the hardware equivalent of running on \"localhost\". Frontier models made functional RTL cheap, so these demos are about to flood the timeline. Don't confuse \"runs on reconfigurable silicon\" with \"ready to compete with custom ASICs\" https://x.com/NojanSheybani/status/2125269999866761588",
-    "date": "Nov 24, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2125282396526530831"
-  },
-  {
-    "text": "Ikigai for the AI era",
-    "date": "Nov 23, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2125056308311187553"
-  },
-  {
-    "text": "Hard not to feel conflicted: thrilled about Jensen’s return. Yet deeply unnerved that a single person has this much influence over AI, the markets, and the world economy. Just me?",
-    "date": "Nov 23, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2124973314766733339"
-  },
-  {
-    "text": "Prescience as a service https://x.com/ai/status/2120956678439055386",
-    "date": "Nov 23, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2124890711346802842"
-  },
-  {
-    "text": "In a decade, we’ll look back on sports betting and prediction markets as a plague on society, no different from how we view Facebook today. Using Sydney Sweeney as thirst-trap bait to hook teenage boys says everything about how predatory this has become.",
-    "date": "Nov 22, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2124704440682942838"
   }
 ]
