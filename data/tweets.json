@@ -1,5 +1,11 @@
 [
   {
+    "text": "VC relics that feel broken in the AI era:\n\n- Single-day weekly IC meetings\n- 10-year fund cycles\n- Pilgrimages to Sand Hill",
+    "date": "Dec 12, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2131784946461356517"
+  },
+  {
     "text": "Strength of signal:\n\nFounder referral > \nInvestor referral >\nCold inbound",
     "date": "Dec 11, 2026",
     "handle": "ai",
@@ -64,11 +70,5 @@
     "date": "Dec 3, 2026",
     "handle": "ai",
     "url": "https://x.com/ai/status/2128555421933940975"
-  },
-  {
-    "text": "Casually fine-tuning a model with @tinkerapi using Claude. It hit an out of memory error on my mac, diagnosed the issue, added gradient accumulation to fix it, and restarted training in the background by itself. Have to pinch myself.",
-    "date": "Dec 2, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2128349759660278106"
   }
 ]
