@@ -1,5 +1,17 @@
 [
   {
+    "text": "Rewatching The Matrix with my 13yo. In 1999, the Wachowskis predicted AI would become an energy problem so massive that machines would turn humans into batteries just to keep it running…",
+    "date": "Dec 19, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2134498249411309899"
+  },
+  {
+    "text": "Interpretability is going to be one of the most urgent themes in AI. https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "date": "Dec 19, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2134389061834194965"
+  },
+  {
     "text": "AI has no real debugger yet. Today when a coding agent cheats by editing the test instead of fixing the bug, our best bet is paying a second AI to check its work.\n\n@NeelNanda5 (ex-Deepmind interpretability lead) warned that smarter models are learning to reason internally and dodge oversight faster than safety can keep up.\n\nGetting AI to solve the root cause, not just pass the test, is an engineering problem. And that’s why this effort matters right now. Turning what's going on inside into concepts humans can verify is how we can trust AI in mission-critical industries. Excited for this collaboration @lrvarshney",
     "date": "Dec 19, 2026",
     "handle": "ai",
@@ -58,17 +70,5 @@
     "date": "Dec 12, 2026",
     "handle": "ai",
     "url": "https://x.com/ai/status/2131784946461356517"
-  },
-  {
-    "text": "Strength of signal:\n\nFounder referral > \nInvestor referral >\nCold inbound",
-    "date": "Dec 11, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2131417554895909103"
-  },
-  {
-    "text": "To see where the real low-hanging fruit in physical AI is, I (Claude) categorized ~1500 SF craigslist gigs from last month and mapped everyday physical labor demand against existing startups (skipping specialized fields, like surgical robotics).\n\nIronically, 27 posts were hiring humans to teleoperate or train robots ($20-$75/hr)\n\nNot so ironically, the #1 category was \"be a human\". 399 posts for clinical trials, focus groups, and studies.",
-    "date": "Dec 8, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2130390500335345939"
   }
 ]
