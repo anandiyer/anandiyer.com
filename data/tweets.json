@@ -1,5 +1,17 @@
 [
   {
+    "text": "The frontier models are still pulling away faster than local models catch up. Free to download doesn't mean fast to run on cheap hardware.\n\nCPUs handle the everyday software around AI. Fast AI still runs on GPUs and fast memory. Even on a laptop, that means a $3,300 MacBook Pro, not a $500 PC.\n\nIn practice, work splits into system 1 and system 2: small, right-sized models for routine tasks, and big cloud models for hard thinking.\n\nJust like Linux made the OS free while people kept paying for servers, the models themselves get cheap.  Hardware, speed, and tying both layers together are what you still pay for.",
+    "date": "Dec 23, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2135820574278770991"
+  },
+  {
+    "text": "AI is racing ahead in math and code. Demis Hassabis even casually hints at P=NP in this MIT clip because these are verifiable domains. You can check answers, generate infinite synthetic data, and trigger recursive self-improvement. Pure scale wins.\n\nBut biology and chemistry don’t work like that. They lack training data (ADME, toxicity etc) and still require a physical “lab in the loop.”\n\nHassabis calls human health AI’s #1 application, and AI “the cavalry” for disease, materials, and climate.\n\nMoving scientific search in silico for a 10x speedup could be one of the biggest opportunities of the next decade.",
+    "date": "Dec 22, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2135498076475576769"
+  },
+  {
     "text": "They found love in a latent space. \n\nI’ll see myself out. https://twitter.com/kalshi/status/2134795955732123978",
     "date": "Dec 21, 2026",
     "handle": "ai",
@@ -58,17 +70,5 @@
     "date": "Dec 16, 2026",
     "handle": "ai",
     "url": "https://x.com/ai/status/2133372529524023737"
-  },
-  {
-    "text": "This is so disturbing, yet I can't stop watching it. Well played @alexandr_wang https://twitter.com/i/status/2133057298092486758",
-    "date": "Dec 16, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2133227763339579618"
-  },
-  {
-    "text": "Stay curious",
-    "date": "Dec 15, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2133022601706615234"
   }
 ]
