@@ -1,5 +1,17 @@
 [
   {
+    "text": "The definitive explanation of \"vertical integration\", courtesy Jack Donaghy (from the best show ever, 30 rock):  https://twitter.com/saranormous/status/2134158493624180933",
+    "date": "Dec 23, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2135929980920213614"
+  },
+  {
+    "text": "'Tis that time of year when predictions start rolling in. I doubt anyone can reliably predict anything past Q1 let alone all of 2027. Still, it’s a fun snapshot of where everyone's head is at right now.\n\nVibed a site to track what VCs, founders and the technorati are saying (h/t Claude):\n\nhttps://predictions.vc/",
+    "date": "Dec 23, 2026",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2135857490898424022"
+  },
+  {
     "text": "The frontier models are still pulling away faster than local models catch up. Free to download doesn't mean fast to run on cheap hardware.\n\nCPUs handle the everyday software around AI. Fast AI still runs on GPUs and fast memory. Even on a laptop, that means a $3,300 MacBook Pro, not a $500 PC.\n\nIn practice, work splits into system 1 and system 2: small, right-sized models for routine tasks, and big cloud models for hard thinking.\n\nJust like Linux made the OS free while people kept paying for servers, the models themselves get cheap.  Hardware, speed, and tying both layers together are what you still pay for.",
     "date": "Dec 23, 2026",
     "handle": "ai",
@@ -58,17 +70,5 @@
     "date": "Dec 18, 2026",
     "handle": "ai",
     "url": "https://x.com/ai/status/2134174188349096225"
-  },
-  {
-    "text": "VC AI psychosis has reached a fever pitch.",
-    "date": "Dec 18, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2134097355951759787"
-  },
-  {
-    "text": "I think about this from @vkhosla too often.\n\nVCs aren't trying to destroy value through ignorance. We do it by passing our own fear onto the founder. https://twitter.com/i/status/2089173114169254189",
-    "date": "Dec 16, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2133372529524023737"
   }
 ]
