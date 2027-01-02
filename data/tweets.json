@@ -1,5 +1,11 @@
 [
   {
+    "text": "Alpha school parents have anti-vaxxer like energy. Constantly evangelizing.",
+    "date": "Jan 1, 2027",
+    "handle": "ai",
+    "url": "https://x.com/ai/status/2139148710865142001"
+  },
+  {
     "text": "Funny kind of serendipity running into Yano right as I was listening to this. The simulation isn’t even hiding it anymore. https://twitter.com/jasonyanowitz/status/2137953652426039391",
     "date": "Dec 31, 2026",
     "handle": "ai",
@@ -64,11 +70,5 @@
     "date": "Dec 23, 2026",
     "handle": "ai",
     "url": "https://x.com/ai/status/2135857490898424022"
-  },
-  {
-    "text": "The frontier models are still pulling away faster than local models catch up. Free to download doesn't mean fast to run on cheap hardware.\n\nCPUs handle the everyday software around AI. Fast AI still runs on GPUs and fast memory. Even on a laptop, that means a $3,300 MacBook Pro, not a $500 PC.\n\nIn practice, work splits into system 1 and system 2: small, right-sized models for routine tasks, and big cloud models for hard thinking.\n\nJust like Linux made the OS free while people kept paying for servers, the models themselves get cheap.  Hardware, speed, and tying both layers together are what you still pay for.",
-    "date": "Dec 23, 2026",
-    "handle": "ai",
-    "url": "https://x.com/ai/status/2135820574278770991"
   }
 ]
